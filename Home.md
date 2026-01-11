@@ -12,7 +12,7 @@ Each monitor operates with its own independent window strip, ensuring that
 windows remain confined to their respective displays and do not "overflow" onto
 adjacent monitors.
 
-![Screencap of Paneru]
+<video src="https://github.com/user-attachments/assets/cbc2e820-635f-408b-923a-6cb47c44704c"></video>
 
 ## Why Paneru?
 
